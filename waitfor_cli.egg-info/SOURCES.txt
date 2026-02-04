@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+waitfor/__init__.py
+waitfor/cli.py
+waitfor_cli.egg-info/PKG-INFO
+waitfor_cli.egg-info/SOURCES.txt
+waitfor_cli.egg-info/dependency_links.txt
+waitfor_cli.egg-info/entry_points.txt
+waitfor_cli.egg-info/requires.txt
+waitfor_cli.egg-info/top_level.txt

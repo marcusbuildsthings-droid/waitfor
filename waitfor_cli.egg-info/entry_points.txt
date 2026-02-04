@@ -1,0 +1,2 @@
+[console_scripts]
+waitfor = waitfor.cli:main
